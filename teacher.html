@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="google-translate-customization" content="9f841e7780177523-3214ceb76f765f38-gc38c6fe6f9d06436-c">
+        </meta>
+    
+          <!-- site metas -->
+          <title>Tutor Plaza - Educator Form</title>
+          <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    
+          <meta name="keywords" content="online learning platform, e-learning, Tutor Plaza, virtual tutoring, online courses, educational resources, interactive learning, study from home, online education, personalized learning">
+          <meta name="description" content="Tutor Plaza is a premier online learning platform offering personalized courses, virtual tutoring, and educational resources to help students excel. Learn anytime, anywhere with our expert tutors and interactive lessons.">
+          <meta name="author" content="Tutor Plaza Team">
+          <link rel="shortcut icon" href="img/logo.jpeg" type="image/x-icon">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    
+    
+        <!-- Favicon -->
+        <link href="img/icon.png" rel="icon">
+    
+        <!-- Google Web Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&display=swap"
+            rel="stylesheet">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+        <link href="lib/animate/animate.min.css" rel="stylesheet">
+        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/style.css" rel="stylesheet">
+        <link href="chat.css" rel="stylesheet">
+        <style>
+            .whatsapp-button {
+        position: fixed;
+        bottom: 20px;
+        left: 20px;
+        background-color: #25D366;
+        color: white;
+        border: none;
+        border-radius: 50px;
+        padding: 15px 20px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        animation: pulse 1.5s infinite;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+        font-weight: bold;
+      }
+    
+      .whatsapp-icon {
+        width: 24px;
+        height: 24px;
+      }
+    
+      @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+        100% { transform: scale(1); }
+      }
+        </style>
+    </head>
+<body>
+      <!-- Spinner Start -->
+      <div id="spinner"
+      class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+      <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+          <span class="sr-only">Loading...</span>
+      </div>
+  </div>
+  <!-- Spinner End -->
+
+
+  <!-- Navbar Start -->
+  <nav class="navbar navbar-expand-lg bg-white navbar-light shadow sticky-top p-0">
+      <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+        <p class="m-0 fw-bold" style="font-size: 25px;"><img src="img/logo.png" alt="" height="80px" style="padding: 10px;">  Tutor<span
+            style="color: #e95009;">Plaza</span></p>
+      </a>
+      <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+          <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+          <div class="navbar-nav ms-auto p-4 p-lg-0">
+              <a href="index.html" class="nav-item nav-link">Home</a>
+              <a href="student.html" class="nav-item nav-link">Tutor Form</a>
+              <a href="teacher.html" class="nav-item nav-link active">Educator Form</a>
+              <a href="courses.html" class="nav-item nav-link">Courses</a>
+              <div class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                  <div class="dropdown-menu fade-down m-0">
+                      <a href="team.html" class="dropdown-item">Our Team</a>
+                      <a href="testimonial.html" class="dropdown-item">Reviews</a>
+
+                  </div>
+              </div>
+              <a href="contact.html" class="nav-item nav-link">Contact</a>
+              <a href="#" class="nav-item nav-link">
+
+              <div id="google_translate_element">
+              </div>
+
+
+              </a>
+          </div>
+      </div>
+  </nav>
+  <!-- Navbar End -->
+
+
+  <div id="chatbot">
+      <span>💬</span>
+  </div>
+
+  <div id="chatbot-box">
+      <div id="chatbot-messages">
+          <div class="message">
+              <img class="avatar" src="smart.jpg" alt="Bot Avatar">
+              <div class="bot-message">Hi! How can I assist you today?</div>
+          </div>
+          <button class="btn btn-outline-primary btn-sm mt-2 question">What is Tutor Plaza?</button>
+          <button class="btn btn-outline-primary btn-sm mt-1 question">How can I join as a student?</button>
+          <button class="btn btn-outline-primary btn-sm mt-1 question">How do I become an educator?</button>
+          <button class="btn btn-outline-primary btn-sm mt-1 question">What subjects are offered?</button>
+          <button class="btn btn-outline-primary btn-sm mt-1 question">How does online tutoring work?</button>
+          <button class="btn btn-outline-primary btn-sm mt-1 question">What are the benefits of Tutor Plaza?</button>
+      </div>
+      <div id="chatbot-input">
+          <input type="text" placeholder="Type your message...">
+          <button>Send</button>
+      </div>
+  </div>
+
+
+  
+  
+  
+  <div class="container mt-5">
+    <h2 class="text-center mb-4">Join Us as a Educator</h2>
+    <form action="https://formspree.io/f/xkgobvnw" method="POST" id="teacherForm">
+        <div class="mb-3">
+            <label for="firstName" class="form-label">First Name</label>
+            <input type="text" class="form-control" id="firstName" name="firstName" required>
+        </div>
+        <div class="mb-3">
+            <label for="middleName" class="form-label">Middle Name</label>
+            <input type="text" class="form-control" id="middleName" name="middleName">
+        </div>
+        <div class="mb-3">
+            <label for="fullName" class="form-label">Last Name</label>
+            <input type="text" class="form-control" id="fullName" name="fullName" required>
+        </div>
+        <div class="mb-3">
+            <label for="age" class="form-label">Age</label>
+            <input type="number" class="form-control" id="age" name="age" required>
+        </div>
+        <div class="mb-3">
+            <label for="gender" class="form-label">Gender</label>
+            <select class="form-select" id="gender" name="gender" required>
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label for="experience" class="form-label">Experience of Teaching (in years)</label>
+            <input type="number" class="form-control" id="experience" name="experience" required>
+        </div>
+        <div class="mb-3">
+            <label for="degree" class="form-label">Degree</label>
+            <input type="text" class="form-control" id="degree" name="degree" required>
+        </div>
+        <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" name="email" required>
+        </div>
+        <div class="mb-3">
+            <label for="contactNumber" class="form-label">Contact Number</label>
+            <input type="tel" class="form-control" id="contactNumber" name="contactNumber" required>
+        </div>
+        <div class="mb-3">
+            <label for="address" class="form-label">Address</label>
+            <input type="text" class="form-control" id="address" name="address" required>
+        </div>
+        <div class="mb-3">
+            <label for="whyHire" class="form-label">Why Should We Hire You as an Educator? (Minimum 100 words)</label>
+            <textarea class="form-control" id="whyHire" name="whyHire" rows="5" minlength="100" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Submit</button>
+    </form>
+
+    <div id="uploadSection" class="mt-4" style="display:none;">
+        <h4 class="text-center">Upload Your Resume</h4>
+        <form id="resumeForm">
+            <div class="mb-3">
+                <label for="resumeEmail" class="form-label">Email</label>
+                <input type="email" class="form-control" id="resumeEmail" name="resumeEmail" required>
+            </div>
+            <div class="mb-3">
+                <label for="resumeContact" class="form-label">Contact Number</label>
+                <input type="tel" class="form-control" id="resumeContact" name="resumeContact" required>
+            </div>
+            <div class="mb-3">
+                <label for="resumeFile" class="form-label">Upload Resume</label>
+                <input type="file" class="form-control" id="resumeFile" name="resumeFile" required>
+            </div>
+            <button type="button" class="btn btn-success w-100" id="sendResume">Send Resume to tutorsplaza@gmail.com</button>
+        </form>
+    </div>
+</div>
+
+<script>
+    $(document).ready(function() {
+        $('#teacherForm').on('submit', function(e) {
+            e.preventDefault();
+            $.ajax({
+                url: $(this).attr('action'),
+                method: 'POST',
+                data: $(this).serialize(),
+                success: function() {
+                    alert('Form submitted successfully!');
+                    $('#teacherForm').hide();
+                    $('#uploadSection').show();
+                },
+                error: function() {
+                    alert('There was an error submitting the form.');
+                }
+            });
+        });
+
+        $('#sendResume').on('click', function() {
+            alert('Resume will be sent to tutorsplaza@gmail.com');
+            // In actual implementation, you would handle file upload and email sending via a backend service.
+        });
+    });
+</script>
+
+<div class="container-xxl py-5 category" id="faq">
+    <div class="container">
+        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+            
+            <h1 class="mb-5">Frequently Asked Questions</h1>
+        </div>
+        <div class="row g-2">
+            <div class="col-12">
+                <div class="accordion" id="accordionExample">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            What does  Tutor Plaza  do ?
+                        </button>
+                      </h2>
+                      <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            Tutor Plaza offers professional home tutor in Bhubaneswar for students in classes 1-12, catering specifically to the ICSE and CBSE boards.
+
+                            For more information, please visit Tutor Plaza official website at 🌐 
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Why Subjects do you Offer Tuition for ?
+                        </button>
+                      </h2>
+                      <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            Our Home Tutor in Bhubaneswar offer tuition in a wide range of subjects including Mathematics, Science, English, History, Computer Science  and more. Please check our <a href="">official website</a> 🌐 for more information.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            How do I enroll in my child in Tutor Plaza program ?
+                        </button>
+                      </h2>
+                      <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            You can enroll your child by filling out the enrollment form on our website or by contacting our customer service team at 📞 +91 90313 58194
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                           What is the registration fees to join Tutor Classes ?
+                          </button>
+                        </h2>
+                        <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                Chill! We don't take any registration fees. 😉      
+                            </div>
+                        </div>
+                      </div>
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                            Are Your Educators Qualified ?
+                          </button>
+                        </h2>
+                        <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                          <div class="accordion-body">
+                            Yes, all our home tutor in Bhubaneswar are highly qualified with extensive experience in their respective subjects. They undergo a rigorous selection process to ensure high-quality teaching.😎
+                            <p>Some of the most popular free services offered by Tutor Plaza that are in high demand today include:</p>
+                            <ul>
+                                <li>Free Demo Classes for Students</li>
+                                <li>Free Personalized Learning Assessments</li>
+                                <li>Free Parent-Teacher Consultations</li>
+                                <li>Free Guidance on Syllabus Selection (CBSE, ICSE, Odisha State Board)</li>
+                            </ul>
+                            
+                          </div>
+                        </div>
+                      </div>
+                  </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- FAQ End  -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+    <a href="https://wa.me/917978768509?text=Hello%20Tutor%20Plaza,%20I%20am%20interested%20in%20your%20home%20tuition%20services." 
+    class="whatsapp-button" target="_blank">
+   <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="whatsapp-icon">
+How  May I Help You
+ </a>
+ 
+   <!-- Footer Start -->
+   <div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container py-5">
+        <div class="row g-5">
+            <div class="col-lg-4 col-md-6">
+                <h4 class="text-white mb-3">Quick Link</h4>
+                <p><a class="text-light" href="about.html">About Us</a></p>
+                <p><a class="text-light" href="contact.html">Contact Us</a></p>
+                <p><a class="text-light" href="privacy.html">Privacy Policy</a></p>
+                <p><a class="text-light" href="terms.html">Terms & Condition</a></p>
+                <p><a class="text-light" href="#faq">FAQs & Help</a></p>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <h4 class="text-white mb-3">Contact</h4>
+                <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Bhubaneswar, Odisha</p>
+                <p class="mb-2"><i class="fab fa-whatsapp me-3"></i>+91 79787 68509</p>
+
+
+                <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+91 62968 81523</p>
+                <p class="mb-2"><i class="fa fa-envelope me-3"></i>tutorsplaza@gmail.com</p>
+                <div class="d-flex pt-2">
+                    <a class="btn btn-outline-light btn-social" href="https://x.com/tutorsplaza"><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-outline-light btn-social" href="https://www.facebook.com/profile.php?id=61570492726949"><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
+                    <a class="btn btn-outline-light btn-social" href="https://www.instagram.com/tutorplaza.in/"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <h4 class="text-white mb-3">Subscribe to our Newsletter</h4>
+                <p>Subscribe now and join our growing community of learners committed to lifelong education! </p>
+                <div class="position-relative mx-auto" style="max-width: 400px;">
+                    <form action="#">
+                        <input class="form-control border-0 w-100 py-3 ps-4 pe-5" type="email"
+                            placeholder="Your email" required>
+                        <button type="submit"
+                            class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2"><a
+                                href="mailto:tutorsplaza@gmail.com">Subscribe</a></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="copyright">
+            <div class="row">
+                <div class="col-md-6" style="text-align: justify  !important;">
+                    &copy; <a  href="index.html" >Tutor Plaza</a>, All Right Reserved
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="chat.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
